@@ -1,0 +1,48 @@
+body{
+  padding: 25px;
+  background-color: #bfd6d9;
+}
+
+
+h1 {
+  font-family: DynaPuff;
+  font-size: 75px;
+  text-align: center;
+  color: #47382e;
+  text-decoration: underline #382d26;
+  text-decoration-style: wavy;
+}
+
+
+p.info {
+  text-align: center;
+  color: #785742;
+  font-family: "Sour Gummy", sans-serif;
+  font-size: 20px;
+}
+
+
+p {
+  text-align: center;
+  color: #785742;
+  font-family: "Sour Gummy", sans-serif;
+  font-size: 30px;
+}
+ 
+button {
+  text-align: center;
+  margin: 10px 10px;
+  padding: 50px 50px;
+  font-size: 25px;
+  font-family: DynaPuff;
+  border-radius: 20%;
+  background-color: #382d26;
+  color: #e3bfa8;
+}
+
+
+button:hover {
+  background-color: #edddd3;
+  color: #544e4a;
+}
+
